@@ -12,6 +12,7 @@ Lab2Gpx tries to detect your browser language. Use this to manually switch the l
 ### Limit
 Limits the Download to this number of Adventure Labs. Even if there are more in the search result.
 Set this to 0 for no limit.
+
 ⚠️ Large/No Limit in combination with large `radius` can result in very long download times or even in time outs. You may get error 500 you try to fetch too many Adventure Labs in one download.
 
 ### Cache Type
@@ -32,7 +33,7 @@ This is usefull to directly see linears on the map or filter them inside the app
 
 
 ## Code
-There are two ways to generate the code. You can either specify the prefix and decide whether you want a separator between code and stage, or you can specify a [[Custom-Code-Templates|custom code template]], which gives you more control over how the code is generated.
+There are two ways to generate the code. You can either specify the prefix and decide whether you want a separator between code and stage, or you can specify a [custom code template](https://github.com/mirsch/lab2gpx/wiki/Custom-Code-Templates), which gives you more control over how the code is generated.
 You can find a detailed discussion on this in [#181](https://github.com/mirsch/lab2gpx/issues/181)
 
 
