@@ -6,4 +6,5 @@ If you find bugs or have feature requests, feel free to [open an issue](https://
 This wiki is open to everyone. If you find a typo, want to add information, or have tips that might be helpful to others, please don't hesitate to contribute.
 
 [[Settings|Settings]]
+
 [[Api|Api]]
