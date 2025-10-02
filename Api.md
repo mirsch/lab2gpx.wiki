@@ -16,7 +16,7 @@ curl 'https://api.lab2gpx.gcutils.de/download' \
 --data-raw '{"version":2,"locale":"en","radius":15,"coordinates":{"lat":52.520008,"lon":13.404954},"limit":300,"cacheType":"Lab Cache","linear":"default","prefix":"LC","stageSeparator":true,"customCodeTemplate":null,"userGuid":null,"completionStatuses":["0","1","2"],"includeQuestion":true,"includeWaypointDescription":true,"includeCacheDescription":true,"excludeOwner":null,"excludeNames":null,"excludeUuids":null,"quirksL4Ctype":false,"outputFormat":"zippedgpx"}'
 ```
 
-The response is eighter HTTP Status 200 and the file or any other Status Code and the error message in a json response.
+The response is either HTTP Status 200 and the file or any other Status Code and the error message in a json response.
 
 ## Lab2Gpx Code and UUID
 to match other/old data you may require the Lab2Gpx Code for an UUID or vice versa
