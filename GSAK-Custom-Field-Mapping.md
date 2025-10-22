@@ -1,5 +1,7 @@
 Lab2Gpx provides some structured data in a custom XML namespace. It's possible to import this data into GSAK e.g. for filtering or statistics.
 
+⚠️ This is currently only available in the `GPX` output and not in `GPX with Waypoints`
+
 ## Add Custom Fields in GSAK
 in GSAK go to Waypoint → Custom Data and press the "Fields" button.
 
