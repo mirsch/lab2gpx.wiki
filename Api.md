@@ -56,4 +56,12 @@ to match other/old data you may require the Lab2Gpx Code for an UUID or vice ver
 GET https://api.lab2gpx.gcutils.de/lab2gpx-data/by-code/<CODE>
 GET https://api.lab2gpx.gcutils.de/lab2gpx-data/by-uuid/<UUID>
 ```
-will give you the corresponding data from the Lab2Gpx Database or HTTP Status 404 if the information was not found in the DB 
+will give you the corresponding data from the Lab2Gpx Database or HTTP Status 404 if the information was not found in the DB.
+
+These 2 calls tell you nothing about the current state of the Adventure Lab.
+It's meant to get the data Lab2Gpx stores in it's database. This call gives you the `code` for the given UUID/GUID nothing more (title and coordinates are just for orientation/debug). This data is only updated once (the first time lab2gpx downloads the Adventure Lab)
+The only interesting data in the response is `uuid`, `code` and `parent`.
+
+if `parent` is null, `uuid` is the UUID/GUID of the Adventure Lab \
+if `parent` is not null, `uuid` is the UUID/GUID of the Stage and `parent` is the UUID/GUID of the Adventure Lab \
+`code` is the code fragment.
