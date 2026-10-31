@@ -16,7 +16,13 @@ Set this to 0 for no limit.
 ⚠️ Large/No Limit in combination with large `radius` can result in very long download times or even in time outs. You may get error 500 you try to fetch too many Adventure Labs in one download.
 
 ### Cache Type
-Select the Geocache Type for the GPX File. Garmin GPS devices do not support Adventure Labs. You probably want to export them as virtual or event caches.
+Select the Geocache Type for the GPX File. Garmin GPS devices do not support Adventure Labs. You probably want to export them as virtual, event or webcam caches.
+
+Available types (these are also the allowed values for `cacheType` in the [API](Api)):
+- `Lab Cache`
+- `Virtual Cache`
+- `Mega-Event Cache`
+- `Webcam Cache`
 
 ### Linear Adventure Labs
 Mark Linear Adventure Labs.
